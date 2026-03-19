@@ -1,0 +1,10 @@
+/Assets/ArtRes/PureNature/Scenes/Scene_Demo/Scene_Demo_Terrain.asset filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Graveyard_atlas1.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Graveyard_atlas1_nmp.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Mausoleum_Atlas.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Mausoleum_Atlas_nmp.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Tombs1.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Tombs1_nmp.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Trees.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Trees_Branches.tif filter=lfs diff=lfs merge=lfs -text
+/Assets/ArtRes/Top-Down[[:space:]]Graveyard/_Origin/Textures/Trees_nmp.tif filter=lfs diff=lfs merge=lfs -text
